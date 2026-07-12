@@ -1,0 +1,47 @@
+// Exception: used to handle unexpected runtime error
+//types: try-catch block, try-catch-finally block
+
+// try with multiple catch block and finally in the end:
+class ExceptionHandling
+{
+    // public static void Main(string[] args)
+    // {
+    //     string msg = "";
+    //     try
+    //     {
+    //         int a, b, c;
+    //         Console.WriteLine("Enter first number");
+    //         a = Convert.ToInt32(Console.ReadLine());
+
+    //         Console.WriteLine("Enter second number");
+    //         b = Convert.ToInt32(Console.ReadLine());
+
+    //         c = a / b;
+    //         Console.WriteLine(c);
+    //         msg = "success";
+    //     }
+    //     catch (FormatException)
+    //     {
+    //         Console.WriteLine("Enter only Numeric values!");
+    //         msg = "failure";
+    //     }
+    //     catch (DivideByZeroException) 
+    //     {
+    //         Console.WriteLine("Cannot divide by zero!");
+    //         msg = "failure";
+    //     }
+    //     finally
+    //     {
+    //         Console.WriteLine(msg);
+    //     }
+
+    //     // single catch block:
+    //     // catch(Exception e)
+    //     // {
+    //     //     Console.WriteLine(e.Message.ToString());
+    //     // }
+
+    // }
+}
+
+

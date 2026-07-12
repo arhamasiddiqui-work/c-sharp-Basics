@@ -1,0 +1,65 @@
+ASCII stands for American Standard Code for Information Interchange.
+
+It is a character encoding standard that assigns a numeric value to each letter, digit, and symbol so computers can store and process text.
+Character	ASCII Value
+A 	65
+B	66
+C	67
+
+a	97
+b	98
+c	99
+
+0	48
+1	49
+2	50
+
+Space ( )	32
+
+!	33
+@	64
+
+example:
+char ch = 'A';
+Console.WriteLine((int)ch);       // 65 answer
+
+int ascii=97;
+Console.WriteLine((char)ascii);     // a answer  
+
+
+DOTNET-BASICS
+│
+├── OOPS
+│   ├── OOPBasics.cs
+│   ├── Constructor.cs
+│   ├── Encapsulation.cs
+│   ├── Property.cs
+│   ├── Inheritance.cs
+│   ├── Polymorphism.cs
+│   ├── Abstraction.cs
+│   ├── AccessModifiers.cs
+│   ├── Interface.cs          ← Start here
+│   ├── SealedClass.cs
+│   └── MethodOverriding.cs   // or OverridingAndHiding.cs
+│
+├── ExceptionHandling
+│   ├── ExceptionHandling.cs
+│   ├── ThrowKeyword.cs
+│   └── CustomException.cs
+│
+├── FileHandling
+│   └── FileIO.cs
+│
+├── Collections
+│   └── Collections.cs
+│
+├── DelegatesAndEvents
+│   ├── Delegate.cs
+│   └── Events.cs
+│
+└── Multithreading
+    └── Thread.cs
+
+
+    EXPLICIT-> EX= EXACTLY WRITTEN
+    IMPLICIT-> IM= IMPLIED / AUTOMATICALLY
